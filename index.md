@@ -41,7 +41,8 @@ For any questions, my email is [gndokaj@vassar.edu](mailto:gndokaj@vassar.edu)
 ## Projects/Research
 
 - Working jointly with Prof A. Seceleanu from University of Nebraska-Lincoln on Binomial Edge Ideals alongside other members of my Polymath Jr. cohort.
-- Worked with Manohar Kumar, PhD in a directed reading program on Lovász-Saks-Schijver ideals and parity binomial edge ideals, under the Twoples DRP. You can find my final project for that over [here](https://github.com/gndok/LSS_ParityIdeals) 
+- Worked with Manohar Kumar, PhD in a directed reading program on Lovász-Saks-Schijver ideals and parity binomial edge ideals, under the Twoples DRP. You can find my final project for that over [here](https://github.com/gndok/LSS_ParityIdeals)
+- In Spring 2026, a few of my classmates and I worked on a paper for our Elementary Number Theory class on Bertrand's postulate/Chebyshev's theorem. We went over Erdős's proof of it, and developed all the techniques needed for it to make the paper somewhat self-contained, you can read it [here](nt-final-paper.pdf)
 
 ## Misc.
 
