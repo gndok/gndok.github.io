@@ -48,6 +48,6 @@ For any questions, my email is [gndokaj@vassar.edu](mailto:gndokaj@vassar.edu)
 
 - I listen to a lot of emo and hardcore music, in fact, I run a radio show at Vassar College with WVKR where I (mostly) play emo called [Emo Over The Years](https://spinitron.com/WVKR/show/291477/Emo-Over-the-Years?layout=1). Check it out.
 - I like to read a lot, I'm a big fan of theory-fiction and postmodernism. Some of my favorite works are _Gravity's Rainbow_ by Thomas Pynchon, _Pale Fire_ by Vladimir Nabukov, _Capitalist Realism_ by Mark Fisher, _Anti-Oedipus: Capitalism and Schizophrenia_ by Gilles Deleuze & Félix Guattari, _Libidinal Economy_ by Jean-François Lyotard, and _Simulacra and Simulation_ by Jean Baudrillard. I also like Reza Negarestani and Thomas Ligotti, but I'm very slowly getting through their works. 
-- If it isn't obvious by my favorite works of literature, I am a big philosophy nerd. I'm mostly interested in 20th century French philosophy and thought arising from it. I also do dabble in some earlier philosophy though, I'm a big Kierkegaard fan.
+- If it isn't obvious by my favorite works of literature, I am a big philosophy nerd. I'm mostly interested in 20th century French philosophy and thought arising from it. I also do dabble in some earlier philosophy though, I'm a big Kierkegaard fan, _Fear and Trembling_ is fantastic.
 
 <script type='text/javascript' id='mapmyvisitors' src='https://mapmyvisitors.com/map.js?cl=ffffff&w=150&t=n&d=jXxFopiMgOLxQEPX8cMgQDIq-YE-6vzhJ-qv_1xk3fE&co=121212&cmo=3acc3a&cmn=ff5353&ct=808080'></script>
