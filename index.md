@@ -55,8 +55,6 @@ For any questions, my email is [gndokaj@vassar.edu](mailto:gndokaj@vassar.edu)
   - **Jean-François Lyotard** — *Libidinal Economy*
   - **Jean Baudrillard** — *Simulacra and Simulation*
   - **Hiroki Azuma** — *Otaku: Japan's Database Animals*
-
-  I also like Reza Negarestani and Thomas Ligotti, but I’m (very) slowly making my way through their work so I won't list them here...
   
 - If it isn't obvious by my favorite works of literature, I am a big philosophy nerd. I'm mostly interested in 20th century French philosophy and thought arising from it. I also do dabble in some earlier philosophy though, I'm a big Kierkegaard fan, _Fear and Trembling_ is fantastic.
 
